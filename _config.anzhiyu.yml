@@ -530,8 +530,10 @@ footer:
         text: 主题
       - link: https://beian.miit.gov.cn/
         text: 粤ICP备2025471170号
+        icon: /img/beian-icon.png
       - link: http://www.beian.gov.cn/
         text: 粤公网安备44011302004979号
+        icon: /img/beian-icon.png
       # - link: https://image.anheyu.com
       #   text: 图床
       # - link: https://beian.miit.gov.cn/

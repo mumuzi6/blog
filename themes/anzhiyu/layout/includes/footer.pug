@@ -84,7 +84,10 @@ if theme.footer.footerBar && theme.footer.footerBar.enable
             include ./third-party/footerBarSubtitle.pug
       .footer-bar-right
         each item in theme.footer.footerBar.linkList
-          a.footer-bar-link(href=url_for(item.link) title=item.text)=item.text
+          a.footer-bar-link(href=url_for(item.link) title=item.text)
+            if item.icon
+              img(src=url_for(item.icon) style="display:inline-block;vertical-align:middle;margin-right:4px;height:14px")
+            =item.text
         if theme.footer.footerBar.cc.enable
           a.footer-bar-link.cc(href=url_for(theme.footer.footerBar.cc.link) title=_p('footer.cc_license'))
             i.anzhiyufont.anzhiyu-icon-copyright-line
