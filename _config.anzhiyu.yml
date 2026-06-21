@@ -426,15 +426,6 @@ footer:
   owner:
     enable: true
     since: 2023
-  icp:
-    enable: true
-    text: 粤ICP备2025471170号
-    link: https://beian.miit.gov.cn/
-  gongan:
-    enable: true
-    text: 粤公网安备44011302004979号
-    link: http://www.beian.gov.cn/
-    icon: /img/beian-icon.png
   custom_text:
   runtime:
     enable: false
@@ -537,6 +528,10 @@ footer:
     linkList:
       - link: https://github.com/anzhiyu-c/hexo-theme-anzhiyu
         text: 主题
+      - link: https://beian.miit.gov.cn/
+        text: 粤ICP备2025471170号
+      - link: http://www.beian.gov.cn/
+        text: 粤公网安备44011302004979号
       # - link: https://image.anheyu.com
       #   text: 图床
       # - link: https://beian.miit.gov.cn/
